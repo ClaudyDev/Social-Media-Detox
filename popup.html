@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <img src="icons/icon16.png" alt="" width="16" height="16" class="header-icon">
+      <span class="header-title">Make Feeds Boring</span>
+    </div>
+    <span class="keyboard-badge" aria-label="Keyboard shortcut: Alt+G">Alt+G</span>
+  </header>
+
+  <div id="welcome-banner" class="welcome-banner" hidden>
+    <span class="welcome-text">Welcome back. Ready to go boring again?</span>
+  </div>
+
+  <main>
+    <section class="current-site-section">
+      <span class="site-label">CURRENT SITE:</span>
+      <div class="site-row">
+        <span id="current-site-name" class="site-name">—</span>
+        <button id="grayscale-toggle"
+                class="toggle-switch"
+                role="switch"
+                aria-checked="false"
+                aria-label="Toggle grayscale">
+          <span class="toggle-knob"></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="metrics-section" class="metrics-section" hidden>
+      <div class="metrics-label-group">
+        <span class="metrics-label">Hide engagement metrics</span>
+        <span id="metrics-sublabel" class="metrics-sublabel"></span>
+      </div>
+      <button id="metrics-toggle"
+              class="toggle-switch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle engagement metric hiding">
+        <span class="toggle-knob"></span>
+      </button>
+    </section>
+
+    <section id="onboarding-section" class="onboarding-section" hidden>
+      <p class="onboarding-text">This extension makes social media less stimulating by removing color and hiding engagement numbers.</p>
+      <p class="onboarding-hint">Toggle grayscale on any site. Works best on social media.</p>
+      <button id="onboarding-dismiss" class="onboarding-dismiss" aria-label="Dismiss onboarding message">Got it</button>
+    </section>
+
+    <section id="sites-section" class="sites-section" hidden>
+      <button id="sites-expand-btn" class="sites-header" aria-label="Expand managed sites list">
+        <span>Managed Sites</span>
+        <span id="expand-chevron" class="expand-chevron">&#9660;</span>
+      </button>
+      <div id="sites-list-container" class="sites-list-container" hidden>
+        <div id="sites-list" class="sites-list"></div>
+        <button id="add-current-site" class="add-site-link" hidden>
+          <span>+</span> <span id="add-site-label">Add current site</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="rating-prompt" class="rating-prompt" hidden>
+      <span class="rating-text">Finding this useful? <a id="rating-link" href="#" class="rating-link">Rate on Chrome Web Store</a></span>
+      <button id="rating-dismiss" class="rating-dismiss" aria-label="Dismiss rating prompt">&times;</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-text">Keyboard: Alt+G to toggle</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
